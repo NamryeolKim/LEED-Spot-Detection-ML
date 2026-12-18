@@ -1,0 +1,50 @@
+{
+  "format": "LEED-generator-settings",
+  "schema_version": 2,
+  "train_slots": [
+    10,
+    100,
+    1000,
+    5000
+  ],
+  "master_seed": 42,
+  "validation_count": 1000,
+  "test_count": 1000,
+  "image_size": 512,
+  "render_parameters": {
+    "spot_sigma_min": 3.0,
+    "spot_sigma_max": 7.0,
+    "heatmap_sigma_min": 2.5,
+    "heatmap_sigma_max": 4.0,
+    "hkmax_min": 3,
+    "hkmax_max": 5,
+    "intensity_min": 0.05,
+    "intensity_max": 1.0,
+    "radial_strength_min": 0.25,
+    "radial_strength_max": 0.75,
+    "order_decay": 0.0
+  },
+  "background_mode": "synthetic_radial_only",
+  "output_dir": "C:/Users/USER/Desktop/머신러닝 기말/leed_dataset_generator",
+  "reference_images": [
+    "C:/Users/USER/Desktop/머신러닝 기말/leed_dataset_generator/LEED_data_structure_reference.JPG"
+  ],
+  "environment": {
+    "generator_version": "V7.2-all-GT",
+    "generator_sha256": "ef9f4dcb69144009a8f3682df4ab4f2f809e2d5dcf2fad592ec1715c2b579f8d",
+    "python_version": "3.12.7",
+    "numpy_version": "2.4.2",
+    "opencv_version": "4.13.0",
+    "scipy_version": "1.17.1"
+  },
+  "saved_at": "2026-12-18T06:39:47+09:00",
+  "input_manifest": {
+    "reference_files": [
+      {
+        "path": "C:/Users/USER/Desktop/머신러닝 기말/leed_dataset_generator/LEED_data_structure_reference.JPG",
+        "name": "LEED_data_structure_reference.JPG",
+        "sha256": "beffeb239c7b6a485d3a6ecc3ae55c4ac775712557ecd81009fa4efea1f6233d"
+      }
+    ]
+  }
+}

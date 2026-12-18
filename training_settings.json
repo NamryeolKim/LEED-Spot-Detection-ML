@@ -1,0 +1,48 @@
+{
+  "trainer_version": "V4.3",
+  "config": {
+    "epochs": 50,
+    "batch_size": 2,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "focal_alpha": 2.0,
+    "focal_beta": 4.0,
+    "neg_pos_ratio": 40,
+    "metric_threshold": 0.3,
+    "match_radius": 6.0,
+    "peak_min_distance": 6,
+    "max_peaks": 1500,
+    "workers": 0,
+    "seed": 42,
+    "early_stopping": 0,
+    "lr_patience": 3,
+    "min_delta": 0.0001,
+    "grad_clip": 5.0,
+    "save_epochs": "10,20,50",
+    "device": "CUDA",
+    "geometry_augmentation": true,
+    "intensity_augmentation": true,
+    "mixed_precision": true,
+    "deterministic": true,
+    "strict_metadata": true
+  },
+  "datasets": [
+    {
+      "root": "C:\\Users\\USER\\Desktop\\머신러닝 기말\\leed_dataset_generator\\LEED_V7_seed42\\dataset_train_10",
+      "resume": ""
+    },
+    {
+      "root": "C:\\Users\\USER\\Desktop\\머신러닝 기말\\leed_dataset_generator\\LEED_V7_seed42\\dataset_train_100",
+      "resume": ""
+    },
+    {
+      "root": "C:\\Users\\USER\\Desktop\\머신러닝 기말\\leed_dataset_generator\\LEED_V7_seed42\\dataset_train_1000",
+      "resume": ""
+    },
+    {
+      "root": "C:\\Users\\USER\\Desktop\\머신러닝 기말\\leed_dataset_generator\\LEED_V7_seed42\\dataset_train_5000",
+      "resume": ""
+    }
+  ],
+  "output_root": "C:\\Users\\USER\\Desktop\\머신러닝 기말\\leed_train"
+}

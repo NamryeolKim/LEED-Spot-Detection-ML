@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "master_seed": 42,
+  "train_counts": [
+    10,
+    100,
+    1000,
+    5000
+  ],
+  "validation_count": 1000,
+  "test_count": 1000,
+  "unique_images": 7000,
+  "dataset_folders": [
+    "dataset_train_10",
+    "dataset_train_100",
+    "dataset_train_1000",
+    "dataset_train_5000"
+  ]
+}
