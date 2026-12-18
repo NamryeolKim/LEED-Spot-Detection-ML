@@ -97,3 +97,10 @@ The real-image evaluation is a single comparative case study, not a statisticall
 The recorded SHA-256 values match the original local input image (`51e5db8fe0370d01c96916f8b3e9c38e44a1d2584dae9bd57495f2be5f8cf936`), best-F1 experimental checkpoint (`d62c37b4450e1c9c006b41139531a8008b0014ce33f941539786013d63b30249`), generator code and reference geometry image. The three Python source files passed Python AST syntax parsing. Full retraining/inference was not rerun during the submission audit.
 
 The complete generated dataset is large; if generated images cannot be included in the repository, the generator, reference image, exact settings and manifests allow the dataset to be regenerated. Respect the original data provider's licensing terms when redistributing external experimental data.
+
+
+## Synthetic dataset availability
+
+**The generated synthetic dataset was removed from the submission folder and is not uploaded to GitHub due to its large storage size (approximately 3.1 GB).** This does not mean the generation configuration was lost: the original `generation_settings.json` was retained in the generator folder.
+
+The submission includes the generator, the reference LEED image, the exact generation settings (`generation_settings.json`, master seed 42), and dataset manifests in `LEED_data_generation.zip`. Extract the archive, run the V7.2 generator, load the saved JSON file, update the local paths as necessary, and generate the datasets again using the original conditions. The training, validation and test splits can therefore be reconstructed without downloading the original generated images.
