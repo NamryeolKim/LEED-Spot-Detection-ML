@@ -1,0 +1,72 @@
+{
+  "detector_version": "V5.1",
+  "output_root": "C:\\Users\\USER\\Desktop\\Deep Learning for Automated LEED Spot Detection_Physics-Inspired Synthtic Data and Validation\\LEED_detector",
+  "result_dir": "C:\\Users\\USER\\Desktop\\Deep Learning for Automated LEED Spot Detection_Physics-Inspired Synthtic Data and Validation\\LEED_detector\\raw_image_E=261.5_best_f1_20261218_134342_487614",
+  "image_path": "C:\\Users\\USER\\Downloads\\LEED-IV_data_Fe2O3-1x1\\LEED-IV_data_Fe2O3-1x1\\raw_image_E=261.5.png",
+  "image_sha256": "51e5db8fe0370d01c96916f8b3e9c38e44a1d2584dae9bd57495f2be5f8cf936",
+  "model_path": "C:\\Users\\USER\\Desktop\\Deep Learning for Automated LEED Spot Detection_Physics-Inspired Synthtic Data and Validation\\LEED_train\\learner_v4_3_20261218_065845_820654\\04_dataset_train_5000_train_5000\\best_f1.pt",
+  "model_sha256": "d62c37b4450e1c9c006b41139531a8008b0014ce33f941539786013d63b30249",
+  "checkpoint": {
+    "trainer_version": "V4.3",
+    "checkpoint_kind": "inference",
+    "model_name": "KeypointNetV4",
+    "model_input_size": 512,
+    "coordinate_system": "screen-square canonical crop",
+    "epoch": 48,
+    "val_loss": 0.005857737954822369,
+    "val_f1": 0.9995860356009383
+  },
+  "detection_settings": {
+    "metric_threshold": 0.3,
+    "peak_min_distance": 6,
+    "max_peaks": 1500
+  },
+  "input_size": 512,
+  "normalization_percentiles": [
+    1.0,
+    99.5
+  ],
+  "mask_mode": "V7.2 automatic screen/electron-gun geometry",
+  "paired_mask_path": null,
+  "paired_mask_sha256": null,
+  "screen_ellipse_opencv": [
+    [
+      253.9456329345703,
+      250.56890869140625
+    ],
+    [
+      486.11688232421875,
+      489.0027770996094
+    ],
+    4.932340145111084
+  ],
+  "screen_crop_margin": 1.08,
+  "geometry_seed": 42,
+  "original_size_wh": [
+    506,
+    501
+  ],
+  "float_roi_xy_side": [
+    -10.11586669921877,
+    -13.492590942382833,
+    528.1229992675782
+  ],
+  "actual_integer_patch_xy_side": [
+    -11,
+    -14,
+    530
+  ],
+  "original_px_per_canonical_px": 1.03515625,
+  "coordinate_convention": "zero-based pixel centers, x right, y down; cv2 resize half-pixel inverse",
+  "score_definition": "sigmoid heatmap value at local maximum; not calibrated confidence",
+  "heatmap_file_definition": "masked sigmoid probability map in canonical coordinates, float32",
+  "spot_count": 37,
+  "device": "cuda",
+  "torch_version": "2.14.0+cu130",
+  "opencv_version": "4.13.0",
+  "numpy_version": "2.4.2",
+  "software_filtering": "V4.3 local maxima, threshold, NMS, 5x5 subpixel centroid only",
+  "notes": [
+    "전자총 마스크가 검출되지 않았습니다. mask_overlay.png를 확인하세요."
+  ]
+}
