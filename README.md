@@ -104,3 +104,14 @@ The complete generated dataset is large; if generated images cannot be included 
 **The generated synthetic dataset was removed from the submission folder and is not uploaded to GitHub due to its large storage size (approximately 3.1 GB).** This does not mean the generation configuration was lost: the original `generation_settings.json` was retained in the generator folder.
 
 The submission includes the generator, the reference LEED image, the exact generation settings (`generation_settings.json`, master seed 42), and dataset manifests in `LEED_data_generation.zip`. Extract the archive, run the V7.2 generator, load the saved JSON file, update the local paths as necessary, and generate the datasets again using the original conditions. The training, validation and test splits can therefore be reconstructed without downloading the original generated images.
+
+
+## Directly accessible source files (no extraction required)
+
+The three original Python programs, generation and training settings, training summary, experimental image, CNN/LLM outputs, and the best-F1 checkpoint for the 5,000-image model are also available as individual files at the repository root. You can inspect the Python files directly in GitHub. To reproduce the experimental CNN overlay without extracting any ZIP archive, run from the repository root after installing the dependencies above:
+
+```powershell
+python leed_detector_v5_1_canonical_512.py --image raw_image_E=261.5.png --model best_f1.pt --output reproduced_results
+```
+
+To regenerate synthetic data, run `python leed_dataset_generator_v7_2_canonical_512.py`, and load the root-level `generation_settings.json` and `LEED_data_structure_reference.JPG`. For retraining, run `python leed_train_spot_keypoint_v4_3_canonical_512_gui.py` and load `training_settings.json`, then select regenerated dataset paths. The four ZIP archives remain available for the full organized directory structure and all four best-F1 checkpoints.
